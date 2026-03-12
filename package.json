@@ -1,0 +1,25 @@
+{
+  "name": "hello_api",
+  "version": "1.0.0",
+  "description": "A simple Node.js API that returns \"Hello\" message",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anujkumar-07/Hello_API.git"
+  },
+  "author": "Anuj kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Anujkumar-07/Hello_API/issues"
+  },
+  "homepage": "https://github.com/Anujkumar-07/Hello_API#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
